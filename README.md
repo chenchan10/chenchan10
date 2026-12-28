@@ -18,7 +18,7 @@
 
 I'm a Bachelor of Science in Computer Engineering (BSCpE) student and multidisciplinary creator working across software development, embedded systems, robotics, UI/UX, and multimedia production.
 
-I enjoy turning practical problems into usable software, interactive systems, and thoughtfully designed digital experiences. My background in both engineering and creative production helps me approach projects from technical and visual perspectives.
+I turn practical problems into usable software, interactive systems, and thoughtfully designed digital experiences. My background in both engineering and creative production helps me approach projects from technical and visual perspectives.
 
 - **Development:** Full-stack web applications, desktop software, APIs, databases, and interactive systems.
 - **Engineering:** Microcontroller projects, sensor integration, robotics, and digital logic design.
