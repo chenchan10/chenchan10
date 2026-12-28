@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Christian Philip Pagalan — Developer, Engineer, Designer" width="100%" />
+  <img src="./banner.png" alt="Christian Philip Pagalan — Developer, Engineer, Designer" width="100%" />
 
   <h1>Christian Philip T. Pagalan</h1>
   <p><strong>Software Developer · Computer Engineering Student · Creative Producer</strong></p>
