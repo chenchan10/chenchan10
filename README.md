@@ -5,7 +5,6 @@
   <p><strong>Software Developer · Computer Engineering Student · Creative Producer</strong></p>
   <p>University of Cebu – Main Campus | Cebu, Philippines</p>
   <p>
-    <a href="https://cpp-portfolio-web.christianphilippagalan.workers.dev/">Portfolio</a> &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/christian-philip-pagalan/">LinkedIn</a> &nbsp;·&nbsp;
     <a href="https://www.behance.net/ChristianPagalan">Behance</a> &nbsp;·&nbsp;
     <a href="mailto:christianphilippagalan@gmail.com">Email</a>
