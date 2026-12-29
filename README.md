@@ -12,9 +12,6 @@
   <p>University of Cebu – Main Campus | Cebu, Philippines</p>
 
   <p>
-    <a href="https://cpp-portfolio-web.christianphilippagalan.workers.dev/">
-      <img src="https://img.shields.io/badge/PORTFOLIO-0B1420?style=for-the-badge&logo=googlechrome&logoColor=24D8C2" alt="Portfolio" />
-    </a>
     <a href="https://www.linkedin.com/in/christian-philip-pagalan/">
       <img src="https://img.shields.io/badge/LINKEDIN-0B1420?style=for-the-badge&logo=linkedin&logoColor=24D8C2" alt="LinkedIn" />
     </a>
@@ -229,10 +226,6 @@ Analytical thinking · Technical troubleshooting · Creative problem-solving · 
 ## 10 // COMMUNICATION CHANNELS
 
 <div align="center">
-
-  <a href="https://cpp-portfolio-web.christianphilippagalan.workers.dev/">
-    <img src="https://img.shields.io/badge/WEB_PORTFOLIO-0B1420?style=for-the-badge&logo=googlechrome&logoColor=24D8C2" alt="Web portfolio" />
-  </a>
 
   <a href="https://www.linkedin.com/in/christian-philip-pagalan/">
     <img src="https://img.shields.io/badge/LINKEDIN-0B1420?style=for-the-badge&logo=linkedin&logoColor=24D8C2" alt="LinkedIn" />
