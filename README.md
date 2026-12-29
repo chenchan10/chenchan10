@@ -72,7 +72,7 @@ I use these tools across professional, personal, and academic projects; depth va
 | :--- | :--- | :--- |
 | **Chosen Generation** | Event registration and merchandise ordering system with an admin dashboard, payment-proof verification, email workflows, and CSV reporting. Next.js, Prisma, Neon PostgreSQL, Supabase, Resend, Turnstile. | Developed |
 | **Multiplayer game prototype** | Collaborative Unity project exploring networked sessions, first-person movement, character systems, and multiplayer integration. C#, URP, Photon Fusion. | In development |
-| **Personal portfolio** | Responsive portfolio presenting development, engineering, design, multimedia work, education, and experience. Hosted on Cloudflare Workers. | [Live website](https://cpp-portfolio-web.christianphilippagalan.workers.dev/) |
+| **Personal portfolio** | Responsive portfolio presenting development, engineering, design, multimedia work, education, and experience. Hosted on Cloudflare Workers. | Web Portfolio |
 | **Arduino parking system** | Three-slot occupancy monitoring, directional vehicle detection, automated servo gate, LCD status, and buzzer alerts. | Academic project |
 | **Digital logic systems** | Four-bit ALU with arithmetic and logic operations, seven-segment display decoding, plus an 8×5 register-bank design. | Academic project |
 | **Line-follower robotics** | Sensor-based autonomous robot developed for a competitive robotics event. | 3rd place, RACCETCon 2024 |
