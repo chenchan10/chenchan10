@@ -24,7 +24,7 @@ I turn practical problems into usable software, interactive systems, and thought
 - **Engineering:** Microcontroller projects, sensor integration, robotics, and digital logic design.
 - **Creative production:** Interface design, digital artwork, graphic design, video editing, and motion graphics.
 - **Currently developing:** Networked gameplay prototypes with Unity and Photon Fusion.
-- **Open to:** Software development, UI/UX, creative production, freelance work, internships, and collaborative projects.
+- **Open to:** Software development, UI/UX, creative production, freelance work, and collaborative projects.
 
 ## Technical stack
 
